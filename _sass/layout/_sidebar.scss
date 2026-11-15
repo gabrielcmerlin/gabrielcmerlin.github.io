@@ -276,7 +276,8 @@
     content: "";
     position: absolute;
     top: -11px;
-    left: calc(50% - 10px);
+    /* Centered on the "Links" button (57px wide, list aligned to its right edge) */
+    right: 18px;
     width: 0;
     border-style: solid;
     border-width: 0 10px 10px;
@@ -293,11 +294,11 @@
     content: "";
     position: absolute;
     top: -10px;
-    left: calc(50% - 10px);
+    right: 18px;
     width: 0;
     border-style: solid;
     border-width: 0 10px 10px;
-    border-color: #fff transparent;
+    border-color: var(--global-bg-color) transparent;
     z-index: 1;
 
     @include breakpoint($large) {
@@ -322,5 +323,14 @@
     &:hover {
       text-decoration: underline;
     }
+  }
+}
+
+/* Phones: the sidebar is a stacking context (it has a transform), so the Links
+   list must be raised as a whole to show above the Events photo carousel. */
+@media (max-width: 1023px) {
+  .sidebar {
+    position: relative;
+    z-index: 10;
   }
 }
