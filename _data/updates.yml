@@ -3,7 +3,7 @@
 # Papers become cards (title + text + button); the other types are one line.
 - date: "Nov 2026"
   type: thesis
-  text: 'My second BSc thesis, "Few-shot Learning for Time Series Classification Using a Tabular Foundation Model", was submitted'
+  text: 'My second BSc thesis, "Few-shot Learning for Time Series Classification Using a Tabular Foundation Model", was approved with a grade of <strong>10/10</strong>.'
 
 - date: "Oct 2026"
   type: paper
@@ -34,7 +34,7 @@
 
 - date: "Dec 2025"
   type: thesis
-  text: 'My first BSc thesis, "Adapting Transformers and Mamba for Time Series Extrinsic Regression", was approved'
+  text: 'My first BSc thesis, "Adapting Transformers and Mamba for Time Series Extrinsic Regression", was approved with a grade of <strong>9.5/10</strong>.'
 
 - date: "Sep 2025"
   type: grant
